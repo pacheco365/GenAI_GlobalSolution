@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+# bioreactor_runs.csv e *.joblib são gerados ao rodar o notebook
